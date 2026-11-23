@@ -16,13 +16,12 @@ export default function Confete() {
     // Depois que a animação acaba, não precisa mais acompanhar o tamanho da janela
     if (terminou) return;
 
-    // Respeita quem pediu menos animação no sistema: nem mede a janela nem baixa a biblioteca
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setTerminou(true);
-      return;
-    }
+    // Respeita quem pediu menos animação no sistema: nem mede a janela nem baixa a biblioteca.
+    // Sem tamanho, o componente continua retornando null.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const atualizar = () => setTamanho({ width: window.innerWidth, height: window.innerHeight });
+    const atualizar = () =>
+      setTamanho({ width: window.innerWidth, height: window.innerHeight });
     atualizar();
     window.addEventListener("resize", atualizar);
     return () => window.removeEventListener("resize", atualizar);

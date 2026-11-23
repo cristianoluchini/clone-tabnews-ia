@@ -10,6 +10,8 @@
 - `npm install`: instala as dependências
 - `npm run dev`: servidor de desenvolvimento em http://localhost:3000
 - `npm run build` / `npm start`: build e servidor de produção
+- `npm run lint`: roda o ESLint (`eslint-config-next/core-web-vitals`, config em `eslint.config.mjs`)
+- `npm run format` / `npm run format:check`: formata / verifica a formatação com o Prettier (config padrão)
 
 No GitHub Codespaces, a porta 3000 é encaminhada para
 `https://$CODESPACE_NAME-3000.$GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN` (aba **Ports** do VS Code).
