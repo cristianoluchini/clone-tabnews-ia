@@ -13,6 +13,10 @@
 - `npm run lint`: roda o ESLint (`eslint-config-next/core-web-vitals`, config em `eslint.config.mjs`)
 - `npm run format` / `npm run format:check`: formata / verifica a formatação com o Prettier (config padrão)
 
+Hook de pre-commit (Husky + lint-staged, ativado pelo script `prepare` no `npm install`): roda
+`eslint --fix --max-warnings=0` e `prettier --write` nos arquivos em stage (config em `.lintstagedrc.json`).
+Qualquer erro ou warning do ESLint, ou arquivo que o Prettier não consiga ler, bloqueia o commit.
+
 No GitHub Codespaces, a porta 3000 é encaminhada para
 `https://$CODESPACE_NAME-3000.$GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN` (aba **Ports** do VS Code).
 Ela é privada por padrão; torne-a pública para compartilhar o link.
