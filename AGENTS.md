@@ -10,6 +10,7 @@
 - `npm install`: instala as dependências
 - `npm run dev`: servidor de desenvolvimento em http://localhost:3000
 - `npm run build` / `npm start`: build e servidor de produção
+- `npm test`: faz o build, sobe o servidor de produção na porta 3001, roda os testes do Vitest (`tests/`) e desliga o servidor no fim
 - `npm run lint`: roda o ESLint (`eslint-config-next/core-web-vitals`, config em `eslint.config.mjs`)
 - `npm run format` / `npm run format:check`: formata / verifica a formatação com o Prettier (config padrão)
 
